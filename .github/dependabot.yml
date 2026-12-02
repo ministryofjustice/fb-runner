@@ -1,12 +1,7 @@
-# Follows the MoJ Developer Portal "Dependabot guidelines":
-#   - minor and patch upgrades are each grouped into a single PR per ecosystem
-#   - major upgrades of development/test dependencies (Ruby) and devDependencies
-#     (JavaScript) are grouped into a single PR per ecosystem
-#   - major upgrades of production dependencies are NOT grouped; they continue to
-#     get their own individual PRs
-#   - minor and patch security fixes are grouped into a single PR per ecosystem
-#     (security fixes ignore cooldown, so they still arrive straight away
-#     https://github.com/dependabot/dependabot-core/discussions/15582)
+# Follows the MoJ Developer Portal Dependabot guidelines.
+# Production major upgrades remain individual PRs.
+# Security updates ignore cooldown:
+# https://github.com/dependabot/dependabot-core/discussions/15582
 #
 # Not covered by Dependabot (CircleCI): orbs and images in .circleci/config.yml.
 # See the team note on how those are kept up to date.
@@ -39,22 +34,30 @@ updates:
       - "dependencies"
       - "ruby"
     groups:
-      # All minor upgrades in one PR
-      minor-updates:
+      # Production updates
+      bundler-production-updates:
+        dependency-type: "production"
         update-types:
           - "minor"
-      # All patch upgrades in one PR
-      patch-updates:
-        update-types:
           - "patch"
-      # All major upgrades of development and test dependencies in one PR
-      dev-major-updates:
+      # Development and test updates
+      bundler-development-updates:
         dependency-type: "development"
         update-types:
+          - "minor"
+          - "patch"
           - "major"
-      # All minor and patch security fixes in one PR
-      security-updates:
+      # Production security fixes
+      bundler-production-security-updates:
         applies-to: security-updates
+        dependency-type: "production"
+        update-types:
+          - "minor"
+          - "patch"
+      # Development and test security fixes
+      bundler-development-security-updates:
+        applies-to: security-updates
+        dependency-type: "development"
         update-types:
           - "minor"
           - "patch"
@@ -81,22 +84,30 @@ updates:
       - "dependencies"
       - "javascript"
     groups:
-      # All minor upgrades in one PR
-      minor-updates:
+      # Production updates
+      npm-production-updates:
+        dependency-type: "production"
         update-types:
           - "minor"
-      # All patch upgrades in one PR
-      patch-updates:
-        update-types:
           - "patch"
-      # All major upgrades of devDependencies in one PR
-      dev-major-updates:
+      # Development updates
+      npm-development-updates:
         dependency-type: "development"
         update-types:
+          - "minor"
+          - "patch"
           - "major"
-      # All minor and patch security fixes in one PR
-      security-updates:
+      # Production security fixes
+      npm-production-security-updates:
         applies-to: security-updates
+        dependency-type: "production"
+        update-types:
+          - "minor"
+          - "patch"
+      # Development security fixes
+      npm-development-security-updates:
+        applies-to: security-updates
+        dependency-type: "development"
         update-types:
           - "minor"
           - "patch"
