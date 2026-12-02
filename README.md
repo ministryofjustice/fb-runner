@@ -61,3 +61,23 @@ in case you want to connect with the datastore you can do via docker:
 ```
 
 Then `open localhost:9000` to see the runner in the browser.
+
+## Dependabot pull request groups
+
+Dependabot uses these groups for dependency updates:
+
+| Ecosystem | Upgrade type | Dependency type | Pull request group |
+| --- | --- | --- | --- |
+| Ruby gems | Minor or patch | Production | `bundler-production-updates` |
+| Ruby gems | Minor, patch or major | Development or test | `bundler-development-updates` |
+| Ruby gems | Major | Production | Individual pull request |
+| JavaScript packages | Minor or patch | Production (`dependencies`) | `npm-production-updates` |
+| JavaScript packages | Minor, patch or major | Development (`devDependencies`) | `npm-development-updates` |
+| JavaScript packages | Major | Production (`dependencies`) | Individual pull request |
+| Ruby gems | Minor or patch security fix | Production | `bundler-production-security-updates` |
+| Ruby gems | Minor or patch security fix | Development or test | `bundler-development-security-updates` |
+| JavaScript packages | Minor or patch security fix | Production | `npm-production-security-updates` |
+| JavaScript packages | Minor or patch security fix | Development | `npm-development-security-updates` |
+| Ruby gems or JavaScript packages | Major security fix | Any | Individual pull request |
+
+The security groups only cover minor and patch security fixes. Major security fixes are opened as individual pull requests.
