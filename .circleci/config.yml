@@ -281,7 +281,7 @@ workflows:
           filters:
             branches:
               only:
-                - main
+                - dependabot/npm_and_yarn/npm-production-updates-ceb7aa6f0d
       - deploy_to_test_dev:
           context: *moj-forms-context
           requires:
