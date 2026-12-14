@@ -281,7 +281,7 @@ workflows:
           filters:
             branches:
               only:
-                - dependabot/bundler/bundler-production-security-updates-c096604e6b
+                - main
       - deploy_to_test_dev:
           context: *moj-forms-context
           requires:
