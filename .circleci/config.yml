@@ -281,7 +281,7 @@ workflows:
           filters:
             branches:
               only:
-                - dependabot/bundler/bundler-development-updates-11910249d7
+                - main
       - deploy_to_test_dev:
           context: *moj-forms-context
           requires:
