@@ -16,7 +16,7 @@ gem 'bootsnap', '>= 1.4.2', require: false
 gem 'faraday'
 gem 'faraday_middleware'
 gem 'fb-jwt-auth', '0.10.0'
-gem 'json', '< 3'
+gem 'json', '< 4'
 gem 'jwt'
 gem 'ostruct'
 gem 'prometheus-client', '~> 4.2.0'
