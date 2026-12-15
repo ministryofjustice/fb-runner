@@ -7,8 +7,8 @@
   },
   "dependencies": {
     "@rails/ujs": "^7.1.600",
-    "@rspack/cli": "^2.3.6",
-    "@rspack/core": "^2.3.6",
+    "@rspack/cli": "^2.3.7",
+    "@rspack/core": "^2.3.7",
     "@swc/core": "^1.16.30",
     "accessible-autocomplete": "^2.0.4",
     "compression-webpack-plugin": "^12.0.0",
@@ -16,7 +16,7 @@
     "govuk-frontend": "6.6.0",
     "mini-css-extract-plugin": "^2.0.0",
     "rspack-manifest-plugin": "^5.2.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "sass-loader": "^17.1.1",
     "shakapacker": "10.3.2",
     "style-loader": "^4.0.0",
@@ -24,7 +24,7 @@
     "terser-webpack-plugin": "^5.3.1",
     "webpack": "^5.113.0",
     "webpack-assets-manifest": "^6.5.6",
-    "webpack-cli": "^7.3.1",
+    "webpack-cli": "^7.3.3",
     "webpack-merge": "^6.0.0",
     "webpack-subresource-integrity": "^5.1.0"
   },
