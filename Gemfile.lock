@@ -289,7 +289,7 @@ GEM
     prometheus-client (4.2.5)
       base64
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -526,7 +526,7 @@ DEPENDENCIES
   metadata_presenter (= 3.4.32)
   ostruct
   prometheus-client (~> 4.2.0)
-  puma (~> 8.1)
+  puma (~> 8.2)
   rack (~> 3.2.9)
   rails (~> 8.1.4.1)
   rails-controller-testing
