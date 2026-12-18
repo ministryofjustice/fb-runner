@@ -31,13 +31,13 @@
   "version": "0.1.0",
   "devDependencies": {
     "@rspack/dev-server": "^2.2.3",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-import": "^17.0.1",
     "postcss-loader": "^8.2.2",
     "postcss-preset-env": "^11.6.3",
     "shakapacker-rspack": "^10.3.2",
-    "webpack-dev-server": "^6.2.0"
+    "webpack-dev-server": "^6.2.1"
   },
   "resolutions": {
     "loader-utils": "2.0.4"
