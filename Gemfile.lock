@@ -80,8 +80,8 @@ GEM
     ansi (1.6.0)
     ast (2.4.3)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1320.0)
-    aws-sdk-core (3.275.0)
+    aws-partitions (1.1327.0)
+    aws-sdk-core (3.278.1)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -90,11 +90,11 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.146.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-kms (1.149.0)
+      aws-sdk-core (~> 3, >= 3.278.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.247.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-s3 (1.248.2)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
@@ -102,7 +102,7 @@ GEM
     base64 (0.3.0)
     bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.26.2)
+    bootsnap (1.27.0)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -131,7 +131,7 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.3.0)
+    drb (2.3.2)
     erb (6.0.7)
     erubi (1.13.1)
     faraday (1.10.6)
@@ -159,7 +159,7 @@ GEM
     faraday-retry (1.0.4)
     faraday_middleware (1.2.1)
       faraday (~> 1.0)
-    fb-jwt-auth (0.10.0)
+    fb-jwt-auth (0.11.0)
       activesupport
       json
       jwt
@@ -258,7 +258,7 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     multipart-post (2.4.1)
     net-imap (0.6.6)
       date
@@ -289,7 +289,7 @@ GEM
     prometheus-client (4.2.5)
       base64
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -356,7 +356,7 @@ GEM
       io-console (~> 0.5)
     request_store (1.7.0)
       rack (>= 1.4)
-    rexml (3.4.7)
+    rexml (3.5.2)
     rinku (2.0.6)
     rouge (5.1.0)
       strscan (~> 3.1)
@@ -488,7 +488,7 @@ GEM
     unicorn (5.8.0)
       kgio (~> 2.6)
       raindrops (~> 0.7)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     web-console (4.3.0)
       actionview (>= 8.0.0)
@@ -519,14 +519,14 @@ DEPENDENCIES
   dotenv-rails (~> 3.2.0)
   faraday
   faraday_middleware
-  fb-jwt-auth (= 0.10.0)
+  fb-jwt-auth (= 0.11.0)
   json (< 3)
   jwt
   listen (~> 3.10)
   metadata_presenter (= 3.4.32)
   ostruct
   prometheus-client (~> 4.2.0)
-  puma (~> 8.1)
+  puma (~> 8.2)
   rack (~> 3.2.9)
   rails (~> 8.1.4.1)
   rails-controller-testing
