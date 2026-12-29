@@ -37,7 +37,7 @@ group :development, :test do
   gem 'rspec-rails', '~> 8.1.0'
   gem 'simplecov'
   gem 'simplecov-console'
-  gem 'site_prism', '~> 6.0'
+  gem 'site_prism', '~> 6.1'
   gem 'timecop'
   gem 'webmock'
 end
