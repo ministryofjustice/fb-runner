@@ -34,10 +34,10 @@ group :development, :test do
   gem 'capybara'
   gem 'dotenv-rails', '~> 3.2.0'
   gem 'rails-controller-testing'
-  gem 'rspec-rails', '~> 8.1.0'
+  gem 'rspec-rails', '~> 8.1.1'
   gem 'simplecov'
   gem 'simplecov-console'
-  gem 'site_prism', '~> 6.0'
+  gem 'site_prism', '~> 6.1'
   gem 'timecop'
   gem 'webmock'
 end
